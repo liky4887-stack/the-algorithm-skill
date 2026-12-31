@@ -1,0 +1,26 @@
+# Packaged skill archives
+*.skill
+dist/
+packages/
+
+# Python cache / virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local secrets / environment variables
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary working files
+tmp/
+*.tmp

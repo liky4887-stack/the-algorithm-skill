@@ -1,0 +1,9 @@
+{
+  "stages": [
+    { "name": "Intake & Estimate", "touch_minutes": 25, "wait_minutes": 180, "wip_count": 6, "rework_pct": 10 },
+    { "name": "Approval Hold", "touch_minutes": 10, "wait_minutes": 1440, "wip_count": 14, "rework_pct": 5 },
+    { "name": "Parts / Prep Staging", "touch_minutes": 40, "wait_minutes": 2880, "wip_count": 19, "rework_pct": 12 },
+    { "name": "Core Execution", "touch_minutes": 240, "wait_minutes": 120, "wip_count": 4, "rework_pct": 8 },
+    { "name": "QA & Handoff", "touch_minutes": 30, "wait_minutes": 240, "wip_count": 5, "rework_pct": 4 }
+  ]
+}

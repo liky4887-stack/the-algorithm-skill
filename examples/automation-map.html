@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Automation Map — Northstar Service Co.</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; padding: 24px; background: #f6f7f9; color: #1a202c; }
+    .wrap { max-width: 1080px; margin: 0 auto; }
+    header { margin-bottom: 20px; }
+    h1 { margin: 0 0 6px; font-size: 26px; }
+    .muted { color: #5a6577; font-size: 13px; margin-top: 4px; }
+    .open-q { color: #9c4221; background: #fffaf0; border-left: 3px solid #dd6b20; padding: 4px 8px; margin-top: 6px; font-size: 12px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 20px; }
+    .kpi { background: #fff; border-radius: 10px; padding: 14px 16px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+    .kpi .label { font-size: 12px; color: #5a6577; text-transform: uppercase; letter-spacing: 0.04em; }
+    .kpi .val { font-size: 24px; font-weight: 700; margin-top: 4px; }
+    .card { background: #fff; border-radius: 10px; padding: 18px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid #edf2f7; vertical-align: top; }
+    th { font-size: 12px; text-transform: uppercase; color: #5a6577; }
+    .badge { display: inline-block; color: #fff; font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px; white-space: nowrap; }
+    ol, ul { margin: 8px 0 0; padding-left: 20px; line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Automation Map: Northstar Service Co.</h1>
+      <p class="muted">Audit date: 2026-12-31 · Status: <strong>DONE_WITH_CONCERNS</strong></p>
+      <p>Eliminate unpaid back-office drag and automate only verified, repeatable workflows.</p>
+      <p class="muted"><strong>Adjusted Runway:</strong> 95 cash days - 45 payable days = 50 adjusted runway days (healthy)</p>
+    </header>
+    <div class="grid">
+      <div class="kpi"><div class="label">Audited Hours / Wk</div><div class="val">28.5 h</div></div>
+      <div class="kpi"><div class="label">Reclaimed (Confirmed)</div><div class="val">13.5 h</div></div>
+      <div class="kpi"><div class="label">Reclaimed (Provisional)</div><div class="val">3.5 h</div></div>
+      <div class="kpi"><div class="label">Delete / Automate</div><div class="val">1 / 2</div></div>
+    </div>
+    <section class="card">
+      <h2>All Audited Jobs</h2>
+      <table>
+        <thead><tr><th>Job &amp; Rationale</th><th>Owner</th><th>Verdict</th><th>Hrs/Wk</th><th>Saved/Wk</th><th>Rung</th></tr></thead>
+        <tbody>
+            <tr>
+              <td><strong>Manual weekly KPI slide deck</strong><div class="muted">Legacy reporting ritual replaced by live 3-metric problem-solving agenda.</div></td>
+              <td>Ops Manager</td>
+              <td><span class="badge" style="background:#c0392b">DELETE</span></td>
+              <td>4.5 h</td>
+              <td><strong>4.5 h</strong></td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td><strong>Inbound lead classification and draft follow-up</strong><div class="muted">Fixed categories and templates proven manually; draft-only approval required before send.</div></td>
+              <td>Sales Ops</td>
+              <td><span class="badge" style="background:#1e8449">AUTOMATE</span></td>
+              <td>8.0 h</td>
+              <td><strong>6.0 h</strong></td>
+              <td>Rung 3</td>
+            </tr>
+            <tr>
+              <td><strong>Summarize client renewal contracts for account leads</strong><div class="muted">Provisional hold until client-data AI runtime authorization is confirmed.</div><div class="open-q">Open question: Is the target AI runtime contractually authorized to process client renewal contracts?</div></td>
+              <td>Account Mgmt</td>
+              <td><span class="badge" style="background:#1e8449">AUTOMATE</span></td>
+              <td>5.0 (est) h</td>
+              <td><strong>3.5 h</strong></td>
+              <td>Rung 3</td>
+            </tr>
+            <tr>
+              <td><strong>Complex billing/warranty exception handling</strong><div class="muted">Free-text Babel statuses still inconsistent; define defect taxonomy and run manual tent first.</div></td>
+              <td>Support Lead</td>
+              <td><span class="badge" style="background:#b7791f">HAND_RUN_FIRST</span></td>
+              <td>6.0 (est) h</td>
+              <td><strong>3.0 h</strong></td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <td><strong>Executive renewal conversations with top 10 accounts</strong><div class="muted">High-trust human judgment; automate background prep only, keep conversation human.</div></td>
+              <td>Founder</td>
+              <td><span class="badge" style="background:#4a5568">KEEP_BY_HAND</span></td>
+              <td>5.0 h</td>
+              <td><strong>0.0 h</strong></td>
+              <td>—</td>
+            </tr></tbody>
+      </table>
+    </section>
+    <section class="card"><h2>Weekly Cadence (Top Focus)</h2><ul><li><strong>Inbound leads waiting &gt; 4 hours for first reply</strong> — Owner: Sales Ops | Metric: Median first-response time (&lt; 15 minutes)</li><li><strong>Billing/warranty escalations using inconsistent free text</strong> — Owner: Support Lead | Metric: Tickets coded with standard taxonomy (100%)</li></ul></section>
+    <section class="card">
+      <h2>Next Moves (Deletions First)</h2>
+      <ol><li>Delete the manual weekly slide deck immediately (reclaims 4.5 hrs/wk).</li><li>Run inbound-lead-triage at Rung 3 until 5 consecutive accepted runs are logged.</li><li>Verify AI runtime authorization before starting client-contract-summary build.</li></ol>
+    </section>
+  </div>
+</body>
+</html>

@@ -1,0 +1,103 @@
+{
+  "business_name": "Northstar Service Co.",
+  "audit_date": "2026-12-31",
+  "cash_runway_note": "95 cash days - 45 payable days = 50 adjusted runway days (healthy)",
+  "summary_goal": "Eliminate unpaid back-office drag and automate only verified, repeatable workflows.",
+  "status": "DONE_WITH_CONCERNS",
+  "jobs": [
+    {
+      "id": "weekly-slide-deck",
+      "name": "Manual weekly KPI slide deck",
+      "owner": "Ops Manager",
+      "runs_per_week": 1,
+      "hours_per_week": 4.5,
+      "estimated_hours_saved": 4.5,
+      "is_estimate": false,
+      "verdict": "DELETE",
+      "provisional": false,
+      "data_sensitivity": "internal",
+      "earliest_failed_step": "step_1",
+      "reason": "Legacy reporting ritual replaced by live 3-metric problem-solving agenda."
+    },
+    {
+      "id": "inbound-lead-triage",
+      "name": "Inbound lead classification and draft follow-up",
+      "owner": "Sales Ops",
+      "runs_per_week": 50,
+      "hours_per_week": 8.0,
+      "estimated_hours_saved": 6.0,
+      "is_estimate": false,
+      "verdict": "AUTOMATE",
+      "target_rung": 3,
+      "provisional": false,
+      "data_sensitivity": "internal",
+      "earliest_failed_step": "none",
+      "accepted_runs": 2,
+      "reason": "Fixed categories and templates proven manually; draft-only approval required before send."
+    },
+    {
+      "id": "client-contract-summary",
+      "name": "Summarize client renewal contracts for account leads",
+      "owner": "Account Mgmt",
+      "runs_per_week": 12,
+      "hours_per_week": 5.0,
+      "estimated_hours_saved": 3.5,
+      "is_estimate": true,
+      "verdict": "AUTOMATE",
+      "target_rung": 3,
+      "provisional": true,
+      "data_sensitivity": "client",
+      "earliest_failed_step": "none",
+      "accepted_runs": 0,
+      "open_question": "Is the target AI runtime contractually authorized to process client renewal contracts?",
+      "reason": "Provisional hold until client-data AI runtime authorization is confirmed."
+    },
+    {
+      "id": "support-escalation-routing",
+      "name": "Complex billing/warranty exception handling",
+      "owner": "Support Lead",
+      "runs_per_week": 15,
+      "hours_per_week": 6.0,
+      "estimated_hours_saved": 3.0,
+      "is_estimate": true,
+      "verdict": "HAND_RUN_FIRST",
+      "provisional": false,
+      "data_sensitivity": "internal",
+      "earliest_failed_step": "step_3",
+      "reason": "Free-text Babel statuses still inconsistent; define defect taxonomy and run manual tent first."
+    },
+    {
+      "id": "key-account-strategy",
+      "name": "Executive renewal conversations with top 10 accounts",
+      "owner": "Founder",
+      "runs_per_week": 3,
+      "hours_per_week": 5.0,
+      "estimated_hours_saved": 0.0,
+      "is_estimate": false,
+      "verdict": "KEEP_BY_HAND",
+      "provisional": false,
+      "data_sensitivity": "client",
+      "earliest_failed_step": "none",
+      "reason": "High-trust human judgment; automate background prep only, keep conversation human."
+    }
+  ],
+  "weekly_cadence_top3": [
+    {
+      "problem": "Inbound leads waiting > 4 hours for first reply",
+      "owner": "Sales Ops",
+      "metric": "Median first-response time",
+      "target": "< 15 minutes"
+    },
+    {
+      "problem": "Billing/warranty escalations using inconsistent free text",
+      "owner": "Support Lead",
+      "metric": "Tickets coded with standard taxonomy",
+      "target": "100%"
+    }
+  ],
+  "next_moves": [
+    "Delete the manual weekly slide deck immediately (reclaims 4.5 hrs/wk).",
+    "Run inbound-lead-triage at Rung 3 until 5 consecutive accepted runs are logged.",
+    "Verify AI runtime authorization before starting client-contract-summary build."
+  ]
+}

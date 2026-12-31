@@ -1,0 +1,24 @@
+name: Validate Skills Suite
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate all skills and script syntax
+        run: python3 scripts/validate_all.py
+      - name: Smoke-test bundled scripts
+        run: |
+          python3 skills/algorithm-engine/scripts/route_request.py "audit my business and automate onboarding"
+          python3 skills/algorithm-engine/scripts/render_map.py examples/sample-automation-map.json --out-dir /tmp/algo-map-test
+          python3 skills/simplify-optimize/scripts/cash_velocity.py --current-days 15 --target-days 5 --daily-cogs 10000 --cash-days 90 --payable-days 72
+          python3 skills/accelerate-cycle-time/scripts/cycle_time_audit.py examples/sample-stages.json
+          python3 skills/automate-last/scripts/readiness_gate.py --requirements-questioned --steps-deleted --simplified --cycle-stable --data-authorized --runway-days 60 --rung3-accepted-runs 2 --desired-rung 4

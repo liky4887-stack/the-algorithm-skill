@@ -1,0 +1,52 @@
+{
+  "business_name": "Example Company",
+  "audit_date": "2026-12-31",
+  "cash_runway_note": "90 cash days - 45 payable days = 45 adjusted runway days",
+  "summary_goal": "Cut unpaid operational overhead and automate only proven, standardized workflows.",
+  "status": "DONE_WITH_CONCERNS",
+  "jobs": [
+    {
+      "id": "manual-status-deck",
+      "name": "Internal weekly status slide deck",
+      "owner": "Operations Lead",
+      "runs_per_week": 1,
+      "hours_per_week": 4.0,
+      "estimated_hours_saved": 4.0,
+      "is_estimate": false,
+      "verdict": "DELETE",
+      "provisional": false,
+      "data_sensitivity": "internal",
+      "earliest_failed_step": "step_1",
+      "reason": "Habit from prior manager; replaced by top-3 live metric readout in weekly cadence."
+    },
+    {
+      "id": "lead-triage",
+      "name": "Inbound lead classification and draft reply",
+      "owner": "Sales Ops",
+      "runs_per_week": 40,
+      "hours_per_week": 6.0,
+      "estimated_hours_saved": 4.5,
+      "is_estimate": false,
+      "verdict": "AUTOMATE",
+      "target_rung": 3,
+      "provisional": false,
+      "data_sensitivity": "internal",
+      "earliest_failed_step": "none",
+      "accepted_runs": 0,
+      "reason": "Standardized categories and response templates verified over 20+ manual runs; draft-only approval."
+    }
+  ],
+  "weekly_cadence_top3": [
+    {
+      "problem": "Unfollowed inbound leads older than 24h",
+      "owner": "Sales Ops",
+      "metric": "Median first-response time",
+      "target": "< 15 minutes"
+    }
+  ],
+  "next_moves": [
+    "Stop producing the internal weekly status slide deck immediately.",
+    "Deploy lead-triage as a Rung 3 triggered skill (draft-only; log 5 accepted runs).",
+    "Run weekly cadence every Tuesday on the single lead-response metric."
+  ]
+}
